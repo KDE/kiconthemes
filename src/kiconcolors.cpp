@@ -94,9 +94,9 @@ KIconColors::KIconColors(const QPalette &palette)
         d->lastColorScheme = KColorScheme(QPalette::Active, KColorScheme::Window);
     }
 
-    d->positiveText = d->lastColorScheme->foreground(KColorScheme::PositiveText).color().name();
-    d->neutralText = d->lastColorScheme->foreground(KColorScheme::NeutralText).color().name();
-    d->negativeText = d->lastColorScheme->foreground(KColorScheme::NegativeText).color().name();
+    d->positiveText = d->lastColorScheme->foreground(KColorScheme::PositiveText).color();
+    d->neutralText = d->lastColorScheme->foreground(KColorScheme::NeutralText).color();
+    d->negativeText = d->lastColorScheme->foreground(KColorScheme::NegativeText).color();
 }
 
 KIconColors::~KIconColors()
