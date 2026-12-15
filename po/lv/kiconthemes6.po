@@ -9,13 +9,14 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Einars Sprugis <einars8@gmail.com>, 2009.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kio4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-03 00:41+0000\n"
-"PO-Revision-Date: 2024-04-02 12:40+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:30+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -29,7 +30,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Select Icon…"
-msgstr "Atlasiet ikonu..."
+msgstr "Atlasīt ikonu…"
 
 #: widgets/kicondialog.cpp:331
 #, kde-format
@@ -75,7 +76,7 @@ msgstr "Emblēmas"
 
 #: widgets/kicondialog.cpp:367
 msgid "Emotes"
-msgstr "Emocijas"
+msgstr "Emocijzīmes"
 
 #: widgets/kicondialog.cpp:368
 msgid "Mimetypes"
@@ -98,7 +99,7 @@ msgstr "Citas"
 #: widgets/kicondialog.cpp:443
 #, kde-format
 msgid "Browse…"
-msgstr "Pārlūkot..."
+msgstr "Pārlūkot…"
 
 #: widgets/kicondialog.cpp:645
 #, kde-format
@@ -114,7 +115,7 @@ msgstr "Šajā kategorijā ikonu nav"
 #: widgets/kicondialog.cpp:734 widgets/kicondialog.ui:14
 #, kde-format
 msgid "Select Icon"
-msgstr "Atlasiet ikonu"
+msgstr "Atlasīt ikonu"
 
 #: widgets/kicondialog.cpp:734
 #, kde-format
