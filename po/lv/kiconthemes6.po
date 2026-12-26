@@ -15,16 +15,16 @@ msgstr ""
 "Project-Id-Version: kio4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-03 00:41+0000\n"
-"PO-Revision-Date: 2026-12-13 10:30+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 23.08.5\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 23.08.5\n"
 
 #: widgets/kiconbutton.cpp:83
 #, kde-format
@@ -60,7 +60,7 @@ msgstr "Darbības"
 
 #: widgets/kicondialog.cpp:363
 msgid "Applications"
-msgstr "Programmas"
+msgstr "Lietotnes"
 
 #: widgets/kicondialog.cpp:364
 msgid "Categories"
@@ -756,8 +756,6 @@ msgstr "Meklēt ikonas..."
 #~ msgstr "Izveidot saiti uz URL"
 
 #, fuzzy
-#~| msgctxt "@item:inmenu Open With, %1 is application name"
-#~| msgid "%1"
 #~ msgctxt "@item:inmenu Create New"
 #~ msgid "%1"
 #~ msgstr "%1"
@@ -1007,10 +1005,6 @@ msgstr "Meklēt ikonas..."
 #~ "starpkolekcijas (mapes)."
 
 #, fuzzy
-#~| msgid ""
-#~| "The server was unable to maintain the liveness of the properties listed "
-#~| "in the propertybehavior XML element or you attempted to overwrite a file "
-#~| "while requesting that files are not overwritten. %1"
 #~ msgid ""
 #~ "The server was unable to maintain the liveness of the properties listed "
 #~ "in the propertybehavior XML element or you attempted to overwrite a file "
@@ -1095,7 +1089,6 @@ msgstr "Meklēt ikonas..."
 #~ msgstr "Sīkdatņu brīdinājums"
 
 #, fuzzy
-#~| msgid "Do you want to accept or reject?"
 #~ msgctxt "%2 hostname, %3 optional cross domain suffix (translated below)"
 #~ msgid ""
 #~ "<p>You received a cookie from<br/><b>%2%3</b><br/>Do you want to accept "
@@ -1108,7 +1101,6 @@ msgstr "Meklēt ikonas..."
 #~ msgstr[2] "Vēlaties pieņemt vai noraidīt?"
 
 #, fuzzy
-#~| msgid " <b>[Cross Domain]</b>"
 #~ msgctxt "@item:intext cross domain cookie"
 #~ msgid " [Cross Domain]"
 #~ msgstr " <b>[Starpdomēnu!]</b>"
@@ -1123,10 +1115,6 @@ msgstr "Meklēt ikonas..."
 #~ msgstr "&Tikai šām sīkdatnēm"
 
 #, fuzzy
-#~| msgid ""
-#~| "Select this option to accept/reject only this cookie. You will be "
-#~| "prompted if another cookie is received. <em>(see WebBrowsing/Cookies in "
-#~| "the System Settings)</em>."
 #~ msgid ""
 #~ "Select this option to only accept or reject this cookie. You will be "
 #~ "prompted again if you receive another cookie."
@@ -1139,12 +1127,6 @@ msgstr "Meklēt ikonas..."
 #~ msgstr "Visām sīkdatnēm no šī do&mēna"
 
 #, fuzzy
-#~| msgid ""
-#~| "Select this option to accept/reject all cookies from this site. Choosing "
-#~| "this option will add a new policy for the site this cookie originated "
-#~| "from. This policy will be permanent until you manually change it from "
-#~| "the System Settings <em>(see WebBrowsing/Cookies in the System "
-#~| "Settings)</em>."
 #~ msgid ""
 #~ "Select this option to accept or reject all cookies from this site. "
 #~ "Choosing this option will add a new policy for the site this cookie "
@@ -1161,11 +1143,6 @@ msgstr "Meklēt ikonas..."
 #~ msgstr "Visām &sīkdatnēm"
 
 #, fuzzy
-#~| msgid ""
-#~| "Select this option to accept/reject all cookies from anywhere. Choosing "
-#~| "this option will change the global cookie policy set in the System "
-#~| "Settings for all cookies <em>(see WebBrowsing/Cookies in the System "
-#~| "Settings)</em>."
 #~ msgid ""
 #~ "Select this option to accept/reject all cookies from anywhere. Choosing "
 #~ "this option will change the global cookie policy for all cookies until "
@@ -1503,9 +1480,6 @@ msgstr "Meklēt ikonas..."
 #~ msgstr "*|Visi faili"
 
 #, fuzzy
-#~| msgctxt "Items in a folder"
-#~| msgid "1 item"
-#~| msgid_plural "%1 items"
 #~ msgctxt "@item:intable"
 #~ msgid "%1 item"
 #~ msgid_plural "%1 items"
@@ -1661,7 +1635,6 @@ msgstr "Meklēt ikonas..."
 #~ msgstr "Atkarīgs"
 
 #, fuzzy
-#~| msgid "Description"
 #~ msgctxt "@label"
 #~ msgid "Description"
 #~ msgstr "Apraksts"
@@ -1671,10 +1644,6 @@ msgstr "Meklēt ikonas..."
 #~ msgstr "Ģenerators"
 
 #, fuzzy
-#~| msgctxt ""
-#~| "@label see http://www.semanticdesktop.org/ontologies/2007/01/19/"
-#~| "nie#hasLogicalPart"
-#~| msgid "Has Logical Part"
 #~ msgctxt ""
 #~ "@label see http://www.semanticdesktop.org/ontologies/2007/01/19/"
 #~ "nie#hasPart"
@@ -1828,7 +1797,6 @@ msgstr "Meklēt ikonas..."
 #~ msgstr "Baltās krāsas balanss"
 
 #, fuzzy
-#~| msgid "Directory"
 #~ msgctxt "@label video director"
 #~ msgid "Director"
 #~ msgstr "Mape"
@@ -1846,7 +1814,6 @@ msgstr "Meklēt ikonas..."
 #~ msgstr "Izpildītājs"
 
 #, fuzzy
-#~| msgid "&Release '%1'"
 #~ msgctxt "@label"
 #~ msgid "Release Date"
 #~ msgstr "&Atlaist '%1'"
@@ -1856,52 +1823,41 @@ msgstr "Meklēt ikonas..."
 #~ msgstr "Celiņš"
 
 #, fuzzy
-#~| msgid "URL Resource Invalid"
 #~ msgctxt "@label resource created time"
 #~ msgid "Resource Created"
 #~ msgstr "Nederīgs URL resurss"
 
 #, fuzzy
-#~| msgid "Source"
 #~ msgctxt "@label"
 #~ msgid "Sub Resource"
 #~ msgstr "Avots"
 
 #, fuzzy
-#~| msgctxt "@label modified date of file"
-#~| msgid "Modified"
 #~ msgctxt "@label resource last modified"
 #~ msgid "Resource Modified"
 #~ msgstr "Mainīts"
 
 #, fuzzy
-#~| msgctxt "@label"
-#~| msgid "Rating"
 #~ msgctxt "@label"
 #~ msgid "Numeric Rating"
 #~ msgstr "Reitings"
 
 #, fuzzy
-#~| msgctxt "@title:window"
-#~| msgid "Change Comment"
 #~ msgctxt "@label"
 #~ msgid "Usage Count"
 #~ msgstr "Mainīt komentāru"
 
 #, fuzzy
-#~| msgid "Open File Manager"
 #~ msgctxt "@label"
 #~ msgid "Unix File Group"
 #~ msgstr "Atvērt failu pārvaldnieku"
 
 #, fuzzy
-#~| msgid "Open File Manager"
 #~ msgctxt "@label"
 #~ msgid "Unix File Mode"
 #~ msgstr "Atvērt failu pārvaldnieku"
 
 #, fuzzy
-#~| msgid "Open File Manager"
 #~ msgctxt "@label"
 #~ msgid "Unix File Owner"
 #~ msgstr "Atvērt failu pārvaldnieku"
@@ -2291,7 +2247,6 @@ msgstr "Meklēt ikonas..."
 #~ msgstr "Tips:"
 
 #, fuzzy
-#~| msgid "Create new file type"
 #~ msgid "Create New File Type"
 #~ msgstr "Izveidot jaunu faila tipu"
 
@@ -4496,11 +4451,6 @@ msgstr "Meklēt ikonas..."
 #~ msgstr "Pielietot &visam"
 
 #, fuzzy
-#~| msgid ""
-#~| "Files and folders will be copied into the existing directory, alongside "
-#~| "its existing contents.\n"
-#~| "You will be prompted again in case of a conflict with an existing file "
-#~| "in the directory."
 #~ msgid ""
 #~ "When this is checked the button pressed will be applied to all subsequent "
 #~ "folder conflicts for the remainder of the current job.\n"
@@ -5348,15 +5298,11 @@ msgstr "Meklēt ikonas..."
 #~ msgstr "Rediģēt failu tipu"
 
 #, fuzzy
-#~| msgid "You received a cookie from"
-#~| msgid_plural "You received %1 cookies from"
 #~ msgctxt "@label: multiple cookies"
 #~ msgid "You received %1 cookies from"
 #~ msgstr "Jūs saņēmāt %1 sīkdatni no"
 
 #, fuzzy
-#~| msgid "You received a cookie from"
-#~| msgid_plural "You received %1 cookies from"
 #~ msgctxt "@label: single cookie"
 #~ msgid "You received a cookie from"
 #~ msgstr "Jūs saņēmāt %1 sīkdatni no"
