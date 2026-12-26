@@ -7,8 +7,8 @@
 
 #include "kiconengine.h"
 
+#include "kiconloader.h"
 #include "kiconloader_p.h"
-#include <kiconloader.h>
 
 #include "kiconcolors.h"
 #include <KIconTheme>
