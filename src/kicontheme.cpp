@@ -1066,11 +1066,12 @@ QString KIconThemeDir::iconPath(const QString &name) const
 QStringList KIconThemeDir::iconList(const QStringList &formats) const
 {
     const QDir icondir = constructFileName(QString());
-    const QStringList lst = icondir.entryList(formats, QDir::Files);
+    QStringList lst = icondir.entryList(formats, QDir::Files, QDir::Unsorted);
+    lst.sort(); // If an icon exists as PNG and SVG, the first one is used, so the order must not depend on the file system
 
     QStringList result;
     result.reserve(lst.size());
-    for (const QString &file : lst) {
+    for (const QString &file : std::as_const(lst)) {
         result += constructFileName(file);
     }
     return result;
