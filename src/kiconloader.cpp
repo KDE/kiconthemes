@@ -77,7 +77,6 @@ QStringList deduplicateIconsByName(const QStringList &icons)
     // Eliminate duplicate entries (same icon in different directories)
     QStringList result;
     QSet<QString> names;
-    names.reserve(icons.size());
     for (const auto &icon : icons) {
         const int n = icon.lastIndexOf(QLatin1Char('/'));
         QString name;
