@@ -17,3 +17,4 @@ Options:
  require-passing-tests-on: ['Linux', 'FreeBSD', 'Windows', 'Android']
  enable-lsan: True
  run-installed-library-check-on: ['@all']
+ enable-ubsan: True
