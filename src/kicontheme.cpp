@@ -415,7 +415,7 @@ public:
 private:
     bool mbValid = false;
     KIconLoader::Type mType = KIconLoader::Fixed;
-    KIconLoader::Context mContext;
+    KIconLoader::Context mContext = KIconLoader::Any;
     int mSize = 0;
     int mScale = 1;
     int mMinSize = 1;
